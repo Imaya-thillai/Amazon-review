@@ -29,6 +29,209 @@ const DEMO_FORM: CareerProfileForm = {
   location: "Austin, TX (Hybrid or Remote)",
 };
 
+const SAMPLE_PREVIEW_PLAN: StoredPlanRecord = {
+  userId: "ananya.rao@herpath.demo",
+  planId: "sample-preview",
+  createdAt: new Date().toISOString(),
+  modelId: "amazon.nova-lite-v1:0 (local UI preview)",
+  profile: {
+    name: "Ananya",
+    previousRole: "Senior Product Analyst",
+    breakLength: "3 years",
+    breakReason: "Caregiving and family relocation",
+    skills: ["SQL", "Excel", "Stakeholder communication", "A/B testing", "Tableau", "Agile sprint planning"],
+    targetRole: "Product Manager",
+    weeklyHours: 10,
+    location: "Austin, TX (Hybrid or Remote)",
+  },
+  plan: {
+    skillsGap: {
+      existing: ["SQL & Experimentation", "A/B Testing", "Stakeholder Communication", "Agile Sprint Planning"],
+      transferable: [
+        {
+          skill: "Data-Backed Decision Making",
+          relevance: "Translates directly into product prioritization, KPI definition, and roadmap trade-offs.",
+        },
+        {
+          skill: "Household & Relocation Logistics",
+          relevance: "Reinforces cross-functional coordination, budgeting, and calm execution under ambiguity.",
+        },
+      ],
+      missing: [
+        {
+          skill: "Product Discovery & PRDs",
+          priority: "high",
+          howToBridge: "Draft two 1-page PRDs for mock features using modern user-interview synthesis.",
+        },
+        {
+          skill: "AI-Assisted PM Workflows",
+          priority: "medium",
+          howToBridge: "Practice rapid prototyping and competitive teardowns using modern AI product tools.",
+        },
+      ],
+    },
+    roadmap: [
+      {
+        week: 1,
+        phase: "Foundation",
+        milestone: "Define PM target niche & refresh core metrics vocabulary",
+        actions: [
+          "Audit 8 Austin/remote PM job postings for recurring skills.",
+          "Draft your updated LinkedIn headline and reframed summary.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 2,
+        phase: "Foundation",
+        milestone: "Build a concise break narrative & reconnect with 3 peers",
+        actions: [
+          "Rehearse your 3 break talking points aloud twice.",
+          "Send warm catch-up notes to 3 former product or engineering colleagues.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 3,
+        phase: "Upskilling",
+        milestone: "Complete product discovery & PRD writing sprint",
+        actions: [
+          "Write a 1-page PRD from a real analytics case you owned previously.",
+          "Get peer feedback from one practicing PM.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 4,
+        phase: "Upskilling",
+        milestone: "Refresh experimentation & North Star metric framing",
+        actions: [
+          "Map 3 past A/B tests into PM outcome case studies.",
+          "Review modern AI product evaluation metrics.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 5,
+        phase: "Portfolio & Brand",
+        milestone: "Publish 1 teardown or case study",
+        actions: [
+          "Publish a short product teardown showing problem, metrics, and trade-offs.",
+          "Update resume bullets with measurable outcomes.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 6,
+        phase: "Portfolio & Brand",
+        milestone: "Finalize resume + returnship target list",
+        actions: [
+          "Shortlist 10 companies with returnship or mid-level PM openings.",
+          "Run ATS keyword check against target PM descriptions.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 7,
+        phase: "Portfolio & Brand",
+        milestone: "Complete 2 informational coffee chats",
+        actions: [
+          "Ask hiring managers or PMs about current team challenges.",
+          "Refine portfolio pitch based on feedback.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 8,
+        phase: "Portfolio & Brand",
+        milestone: "Run first full mock product-sense interview",
+        actions: [
+          "Practice a 35-minute product sense prompt with a timer.",
+          "Log top 2 areas to sharpen.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 9,
+        phase: "Outreach & Interviews",
+        milestone: "Submit 5 tailored applications with warm referrals",
+        actions: [
+          "Pair each application with a thoughtful LinkedIn message.",
+          "Track outreach cadence in a simple tracker.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 10,
+        phase: "Outreach & Interviews",
+        milestone: "Deepen analytical & execution interview prep",
+        actions: [
+          "Walk through 3 metric-diagnosis scenarios aloud.",
+          "Polish STAR stories from prior Senior Analyst impact.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 11,
+        phase: "Outreach & Interviews",
+        milestone: "Complete active recruiter screens & iterate",
+        actions: [
+          "Debrief every screen within 24 hours.",
+          "Send concise follow-up notes highlighting role alignment.",
+        ],
+        estimatedHours: 10,
+      },
+      {
+        week: 12,
+        phase: "Outreach & Interviews",
+        milestone: "Prepare final-round panels & compensation framing",
+        actions: [
+          "Research Austin/remote PM salary bands on Levels.fyi.",
+          "Rehearse your 30-60-90 day onboarding plan.",
+        ],
+        estimatedHours: 10,
+      },
+    ],
+    reframedResumeSummary:
+      "Data-driven product and analytics leader with a strong foundation in SQL, experimentation, and cross-functional agile delivery as a Senior Product Analyst. Following a purposeful family and relocation sabbatical, brings sharpened prioritization, stakeholder alignment, and renewed focus to drive measurable customer outcomes as a Product Manager.",
+    interviewTalkingPoints: [
+      {
+        angle: "Narrative Ownership",
+        talkingPoint:
+          "I took an intentional 3-year break for family caregiving and our relocation to Austin. That chapter gave me space to reset, manage complex multi-stakeholder logistics, and return with full focus for a Product Manager role.",
+      },
+      {
+        angle: "Relevance & Currency",
+        talkingPoint:
+          "Throughout my break I stayed sharp on product metrics, modern AI workflows, and experimentation, building directly on my background leading A/B testing and sprint analytics.",
+      },
+      {
+        angle: "Value Today",
+        talkingPoint:
+          "Because I come from Senior Product Analytics, I ramp quickly on product telemetry, define clear success metrics from day one, and bridge engineering and business teams effortlessly.",
+      },
+    ],
+    confidenceActions: [
+      {
+        action: "Write down 5 measurable wins from your Senior Product Analyst years.",
+        whyItHelps: "Grounds your self-story in concrete evidence before updating your resume.",
+      },
+      {
+        action: "Say your 45-second career-break summary aloud three times.",
+        whyItHelps: "Builds calm muscle memory so the topic feels natural in recruiter screens.",
+      },
+      {
+        action: "Message one trusted former colleague for a 15-minute catch-up.",
+        whyItHelps: "Reminds you how your work is remembered and rebuilds professional momentum.",
+      },
+      {
+        action: "Apply to one returnship or stretch PM role before feeling 100% ready.",
+        whyItHelps: "Breaks perfectionism early and turns job search into an iterative experiment.",
+      },
+    ],
+  },
+};
+
 export function App() {
   const [form, setForm] = useState<CareerProfileForm>(() => {
     try {
@@ -250,7 +453,7 @@ export function App() {
                   />
                 </div>
 
-                <div className="field">
+                <div className="field full">
                   <label htmlFor="breakLength">Break Length</label>
                   <input
                     id="breakLength"
@@ -262,14 +465,14 @@ export function App() {
                   />
                 </div>
 
-                <div className="field">
+                <div className="field full">
                   <label htmlFor="breakReason">Break Reason</label>
                   <input
                     id="breakReason"
                     type="text"
                     required
                     list="break-reasons"
-                    placeholder="e.g. Parenting, caregiving"
+                    placeholder="e.g. Parenting, caregiving, relocation"
                     value={form.breakReason}
                     onChange={(e) => updateField("breakReason", e.target.value)}
                   />
@@ -378,16 +581,56 @@ export function App() {
 
         <section className="results-stack">
           {!activePlan ? (
-            <div className="card empty-state">
-              <h2>Ready when you are.</h2>
-              <p>
-                Fill in your background on the left—or click <strong>Try Sample Profile</strong>—to
-                generate a realistic 12-week return plan powered by Amazon Bedrock Nova Lite.
-              </p>
-              <button type="button" className="btn btn-primary" onClick={handleFillDemo}>
-                Load Sample Profile
-              </button>
-            </div>
+            <>
+              <div className="card empty-state">
+                <h2>Ready when you are.</h2>
+                <p>
+                  Fill in your background on the left—or click <strong>Try Sample Profile</strong>—to
+                  generate a realistic 12-week return plan powered by Amazon Bedrock Nova Lite.
+                </p>
+                <div className="btn-row" style={{ justifyContent: "center" }}>
+                  <button type="button" className="btn btn-primary" onClick={handleFillDemo}>
+                    Load Sample Profile
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-secondary"
+                    onClick={() => {
+                      setForm(DEMO_FORM);
+                      setActivePlan(SAMPLE_PREVIEW_PLAN);
+                      setPhaseFilter("All");
+                      setStatusMessage("Showing local UI sample output (connect AWS API for live Bedrock generation).");
+                    }}
+                  >
+                    Preview Sample Output
+                  </button>
+                </div>
+              </div>
+
+              <div className="card">
+                <div className="section-header">
+                  <h2>What Your Return Plan Includes</h2>
+                </div>
+                <div className="preview-grid">
+                  <div className="preview-tile">
+                    <span className="tag tag-sage">1. Skills-Gap Map</span>
+                    <p>Maps existing strengths, transferable break skills, and priority gaps to bridge.</p>
+                  </div>
+                  <div className="preview-tile">
+                    <span className="tag tag-terracotta">2. 12-Week Roadmap</span>
+                    <p>Weekly milestones and concrete tasks calibrated to your available hours.</p>
+                  </div>
+                  <div className="preview-tile">
+                    <span className="tag tag-amber">3. Resume &amp; Interview Prep</span>
+                    <p>Reframed executive summary plus 3 confident break talking points.</p>
+                  </div>
+                  <div className="preview-tile">
+                    <span className="tag tag-sage">4. Confidence Checklist</span>
+                    <p>Low-friction momentum actions saved with your profile history.</p>
+                  </div>
+                </div>
+              </div>
+            </>
           ) : (
             <>
               <div className="plan-banner">

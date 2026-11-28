@@ -509,13 +509,33 @@ h3 {
   margin: 0 auto 18px;
 }
 
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.preview-tile {
+  background: #fffdfb;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.preview-tile p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
 @media (max-width: 960px) {
   .layout-grid {
     grid-template-columns: 1fr;
   }
 
   .skills-grid,
-  .roadmap-grid {
+  .roadmap-grid,
+  .preview-grid {
     grid-template-columns: 1fr;
   }
 }
